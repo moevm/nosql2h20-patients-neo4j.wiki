@@ -1,6 +1,11 @@
 ## Макет
 <img src="https://github.com/moevm/nosql2h20-patients-neo4j/blob/develop/Use case/(1) User main page.PNG">
 <img src="https://github.com/moevm/nosql2h20-patients-neo4j/blob/develop/Use case/(2) Pop-up window to find a patient for editing.PNG">
+<img src="https://github.com/moevm/nosql2h20-patients-neo4j/blob/develop/Use case/(3) Admin main page.PNG">
+<img src="https://github.com/moevm/nosql2h20-patients-neo4j/blob/develop/Use case/(4) Admin menu.PNG">
+<img src="https://github.com/moevm/nosql2h20-patients-neo4j/blob/develop/Use case/(5) Pop-up window to admin authorization.PNG">
+<img src="https://github.com/moevm/nosql2h20-patients-neo4j/blob/develop/Use case/(6) Patient resume.PNG">
+<img src="https://github.com/moevm/nosql2h20-patients-neo4j/blob/develop/Use case/(7) Patient base.PNG">
 
 ## Сценарий использования - «Просмотр статистики заражения COVID-19 в городе Москва в текущую дату»: 
 #### Действующее лицо: Пользователь 
