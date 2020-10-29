@@ -1,5 +1,6 @@
 ## Макет
 <img src="https://github.com/moevm/nosql2h20-patients-neo4j/blob/develop/Use case/(1) User main page.PNG">
+<img src="https://github.com/moevm/nosql2h20-patients-neo4j/blob/develop/Use case/(2) Pop-up window to find a patient for editing.PNG">
 
 ## Сценарий использования - «Просмотр статистики заражения COVID-19 в городе Москва в текущую дату»: 
 #### Действующее лицо: Пользователь 
